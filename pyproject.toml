@@ -1,0 +1,30 @@
+[project]
+name = "zhenxun_plugin_galgame"
+version = "1.0.0"
+description = "真寻 Bot 群友攻略插件 - Galgame 风格的互动养成系统"
+authors = ["Your Name"]
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Framework :: NoneBot",
+    "Topic :: Game",
+]
+
+[project.urls]
+Homepage = "https://github.com/yourusername/zhenxun_plugin_galgame"
+Repository = "https://github.com/yourusername/zhenxun_plugin_galgame"
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta:pep517"
+requires = ["flit_core >=3.9.0"]
+build-backend = "setuptools.build_meta:pep517"
+
+[tool.setuptools.packages.find]
+where = ["zhenxun_plugin_galgame"]
+
+[tool.setuptools]
+packages = ["zhenxun_plugin_galgame"]
